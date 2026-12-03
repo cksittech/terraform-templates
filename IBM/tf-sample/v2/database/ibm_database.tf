@@ -48,6 +48,16 @@ resource "ibm_database" "tf-sample-database" {
       rate_units               = ""
     }
   }
+  backups {
+    preserve = false
+
+    automatic_backups {
+      copy {
+        enabled = false
+        target  = []
+      }
+    }
+  }
   group {
     group_id = ""
 
