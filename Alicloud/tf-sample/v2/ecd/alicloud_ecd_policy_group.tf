@@ -2,6 +2,7 @@ resource "alicloud_ecd_policy_group" "tf-sample-ecd-policy-group" {
   camera_redirect                 = ""
   clipboard                       = ""
   domain_list                     = ""
+  domain_resolve_rule_type        = ""
   end_user_apply_admin_coordinate = ""
   end_user_group_coordinate       = ""
   html_access                     = ""
@@ -37,5 +38,10 @@ resource "alicloud_ecd_policy_group" "tf-sample-ecd-policy-group" {
   client_types {
     client_type = ""
     status      = ""
+  }
+  domain_resolve_rule {
+    description = ""
+    domain      = ""
+    policy      = ""
   }
 }

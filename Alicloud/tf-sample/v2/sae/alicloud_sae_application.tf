@@ -25,6 +25,7 @@ resource "alicloud_sae_application" "tf-sample-sae-application" {
   min_ready_instance_ratio             = 0
   min_ready_instances                  = 0
   namespace_id                         = ""
+  oidc_role_name                       = ""
   oss_ak_id                            = ""
   oss_ak_secret                        = ""
   package_type                         = ""

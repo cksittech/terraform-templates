@@ -69,12 +69,17 @@ resource "alicloud_eflo_cluster" "tf-sample-eflo-cluster" {
     }
   }
   node_groups {
-    image_id               = ""
-    machine_type           = ""
-    node_group_description = ""
-    node_group_name        = ""
-    user_data              = ""
-    zone_id                = ""
+    file_system_mount_enabled = false
+    image_id                  = ""
+    key_pair_name             = ""
+    login_password            = ""
+    machine_type              = ""
+    node_group_description    = ""
+    node_group_name           = ""
+    ram_role_name             = ""
+    user_data                 = ""
+    virtual_gpu_enabled       = false
+    zone_id                   = ""
 
     nodes {
       hostname       = ""
@@ -82,6 +87,11 @@ resource "alicloud_eflo_cluster" "tf-sample-eflo-cluster" {
       node_id        = ""
       vpc_id         = ""
       vswitch_id     = ""
+    }
+    system_disk {
+      category          = ""
+      performance_level = ""
+      size              = 0
     }
   }
 

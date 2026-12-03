@@ -4,6 +4,7 @@ resource "alicloud_slb_master_slave_server_group" "tf-sample-slb-master-slave-se
   name                         = ""
 
   servers {
+    description = ""
     port        = 0
     server_id   = ""
     server_type = ""

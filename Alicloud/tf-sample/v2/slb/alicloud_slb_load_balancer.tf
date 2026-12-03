@@ -16,6 +16,7 @@ resource "alicloud_slb_load_balancer" "tf-sample-slb-load-balancer" {
   resource_group_id              = ""
   slave_zone_id                  = ""
   status                         = ""
+  vpc_id                         = ""
   vswitch_id                     = ""
 
   tags = {}
