@@ -12,6 +12,7 @@ resource "azurerm_data_factory" "tf-sample-data-factory" {
     account_name       = ""
     branch_name        = ""
     git_url            = ""
+    last_commit_id     = ""
     publishing_enabled = false
     repository_name    = ""
     root_folder        = ""
