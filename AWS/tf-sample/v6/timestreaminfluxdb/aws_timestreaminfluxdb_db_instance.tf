@@ -16,6 +16,12 @@ resource "aws_timestreaminfluxdb_db_instance" "tf-sample-timestreaminfluxdb-db-i
   vpc_security_group_ids        = []
   vpc_subnet_ids                = []
 
+  db_backup_configuration {
+    custom_schedule = ""
+    enabled         = false
+    retention_days  = 0
+    type            = ""
+  }
   log_delivery_configuration {
     s3_configuration {
       bucket_name = ""
@@ -25,6 +31,11 @@ resource "aws_timestreaminfluxdb_db_instance" "tf-sample-timestreaminfluxdb-db-i
   maintenance_schedule {
     preferred_maintenance_window = ""
     timezone                     = ""
+  }
+  restore {
+    restore_mode        = ""
+    restore_to_time     = ""
+    source_db_backup_id = ""
   }
 
   tags = {}

@@ -6,6 +6,7 @@ resource "aws_arcregionswitch_plan" "tf-sample-arcregionswitch-plan" {
   recovery_approach               = ""
   recovery_time_objective_minutes = 0
   regions                         = []
+  service_quota_checks_enabled    = false
 
   associated_alarms {
     alarm_type          = ""
@@ -81,6 +82,7 @@ resource "aws_arcregionswitch_plan" "tf-sample-arcregionswitch-plan" {
         lambda {
           cross_account_role = ""
           external_id        = ""
+          payload            = ""
         }
         ungraceful {
           behavior = ""
@@ -99,9 +101,10 @@ resource "aws_arcregionswitch_plan" "tf-sample-arcregionswitch-plan" {
         }
       }
       ec2_asg_capacity_increase_config {
-        capacity_monitoring_approach = ""
-        target_percent               = 0
-        timeout_minutes              = 0
+        capacity_monitoring_approach  = ""
+        target_percent                = 0
+        timeout_minutes               = 0
+        wait_elb_target_group_healthy = ""
 
         asg {
           cross_account_role = ""
@@ -112,9 +115,10 @@ resource "aws_arcregionswitch_plan" "tf-sample-arcregionswitch-plan" {
         }
       }
       ecs_capacity_increase_config {
-        capacity_monitoring_approach = ""
-        target_percent               = 0
-        timeout_minutes              = 0
+        capacity_monitoring_approach  = ""
+        target_percent                = 0
+        timeout_minutes               = 0
+        wait_elb_target_group_healthy = ""
 
         service {
           cluster_arn        = ""
@@ -239,6 +243,7 @@ resource "aws_arcregionswitch_plan" "tf-sample-arcregionswitch-plan" {
             lambda {
               cross_account_role = ""
               external_id        = ""
+              payload            = ""
             }
             ungraceful {
               behavior = ""
@@ -257,9 +262,10 @@ resource "aws_arcregionswitch_plan" "tf-sample-arcregionswitch-plan" {
             }
           }
           ec2_asg_capacity_increase_config {
-            capacity_monitoring_approach = ""
-            target_percent               = 0
-            timeout_minutes              = 0
+            capacity_monitoring_approach  = ""
+            target_percent                = 0
+            timeout_minutes               = 0
+            wait_elb_target_group_healthy = ""
 
             asg {
               cross_account_role = ""
@@ -270,9 +276,10 @@ resource "aws_arcregionswitch_plan" "tf-sample-arcregionswitch-plan" {
             }
           }
           ecs_capacity_increase_config {
-            capacity_monitoring_approach = ""
-            target_percent               = 0
-            timeout_minutes              = 0
+            capacity_monitoring_approach  = ""
+            target_percent                = 0
+            timeout_minutes               = 0
+            wait_elb_target_group_healthy = ""
 
             service {
               cluster_arn        = ""
