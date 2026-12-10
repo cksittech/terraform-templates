@@ -12,4 +12,8 @@ resource "alicloud_message_service_subscription" "tf-sample-message-service-subs
     dead_letter_target_queue = ""
     enabled                  = false
   }
+  dm_attributes {
+    account_name = ""
+    subject      = ""
+  }
 }

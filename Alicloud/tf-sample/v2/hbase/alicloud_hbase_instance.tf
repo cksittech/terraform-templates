@@ -23,5 +23,11 @@ resource "alicloud_hbase_instance" "tf-sample-hbase-instance" {
   vswitch_id             = ""
   zone_id                = ""
 
+  ip_whitelist {
+    group_name = ""
+    ip_list    = []
+    ip_version = ""
+  }
+
   tags = {}
 }

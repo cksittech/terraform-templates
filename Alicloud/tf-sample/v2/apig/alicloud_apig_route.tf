@@ -1,4 +1,5 @@
 resource "alicloud_apig_route" "tf-sample-apig-route" {
+  deploy      = false
   description = ""
   domain_ids  = []
   http_api_id = ""

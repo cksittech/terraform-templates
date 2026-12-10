@@ -92,6 +92,10 @@ resource "alicloud_db_instance" "tf-sample-db-instance" {
     master_username      = ""
     migration_mode       = ""
   }
+  db_instance_ip_arrays {
+    name         = ""
+    security_ips = []
+  }
   parameters {
     name  = ""
     value = ""

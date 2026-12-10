@@ -20,4 +20,8 @@ resource "alicloud_ots_table" "tf-sample-ots-table" {
     name           = ""
     type           = ""
   }
+  stream_specification {
+    enable_stream   = false
+    expiration_time = 0
+  }
 }

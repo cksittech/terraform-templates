@@ -8,7 +8,8 @@ resource "alicloud_apig_gateway" "tf-sample-apig-gateway" {
 
   log_config {
     sls {
-      enable = false
+      enable       = false
+      project_name = ""
     }
   }
   network_access_config {

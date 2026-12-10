@@ -5,6 +5,8 @@ resource "alicloud_slb_listener" "tf-sample-slb-listener" {
   backend_port                 = 0
   bandwidth                    = 0
   ca_certificate_id            = ""
+  connection_drain             = ""
+  connection_drain_timeout     = 0
   cookie                       = ""
   cookie_timeout               = 0
   delete_protection_validation = false
@@ -17,9 +19,11 @@ resource "alicloud_slb_listener" "tf-sample-slb-listener" {
   health_check                 = ""
   health_check_connect_port    = 0
   health_check_domain          = ""
+  health_check_exp             = ""
   health_check_http_code       = ""
   health_check_interval        = 0
   health_check_method          = ""
+  health_check_req             = ""
   health_check_timeout         = 0
   health_check_type            = ""
   health_check_uri             = ""
@@ -37,12 +41,15 @@ resource "alicloud_slb_listener" "tf-sample-slb-listener" {
   server_group_id              = ""
   sticky_session               = ""
   sticky_session_type          = ""
+  syn_proxy                    = ""
   tls_cipher_policy            = ""
   unhealthy_threshold          = 0
 
   x_forwarded_for {
-    retrive_slb_id    = false
-    retrive_slb_ip    = false
-    retrive_slb_proto = false
+    retrive_client_src_port = false
+    retrive_slb_id          = false
+    retrive_slb_ip          = false
+    retrive_slb_port        = false
+    retrive_slb_proto       = false
   }
 }
