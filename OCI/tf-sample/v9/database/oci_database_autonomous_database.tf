@@ -168,4 +168,10 @@ resource "oci_database_autonomous_database" "tf-sample-database-autonomous-datab
     is_disabled          = false
     vanity_url_host_name = ""
   }
+  vector_user_config {
+    password              = ""
+    secret_id             = ""
+    secret_version_number = 0
+    username              = ""
+  }
 }

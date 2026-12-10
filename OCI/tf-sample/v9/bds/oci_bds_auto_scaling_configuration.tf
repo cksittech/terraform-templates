@@ -5,6 +5,7 @@ resource "oci_bds_auto_scaling_configuration" "tf-sample-bds-auto-scaling-config
   is_enabled             = false
   node_type              = ""
   secret_id              = ""
+  shape                  = ""
 
   policy {
     policy_type = ""

@@ -26,4 +26,10 @@ resource "oci_database_pluggable_database" "tf-sample-database-pluggable-databas
       is_refreshable_clone = false
     }
   }
+  workload_identity_config {
+    provider_configs {
+      desired_state               = ""
+      pluggable_database_provider = ""
+    }
+  }
 }

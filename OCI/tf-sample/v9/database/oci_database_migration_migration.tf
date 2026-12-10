@@ -7,6 +7,7 @@ resource "oci_database_migration_migration" "tf-sample-database-migration-migrat
   description                             = ""
   display_name                            = ""
   freeform_tags                           = {}
+  run_data_verification_trigger           = 0
   source_container_database_connection_id = ""
   source_database_connection_id           = ""
   source_standby_database_connection_id   = ""
@@ -24,10 +25,15 @@ resource "oci_database_migration_migration" "tf-sample-database-migration-migrat
   }
   data_transfer_medium_details {
     access_key_id                  = ""
+    bucket                         = ""
+    container_name                 = ""
     name                           = ""
     region                         = ""
     secret_access_key              = ""
+    secret_access_key_secret_id    = ""
     shared_storage_mount_target_id = ""
+    storage_account_key_secret_id  = ""
+    storage_account_name           = ""
     type                           = ""
 
     object_storage_bucket {

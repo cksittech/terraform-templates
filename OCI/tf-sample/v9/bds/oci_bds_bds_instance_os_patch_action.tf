@@ -6,6 +6,7 @@ resource "oci_bds_bds_instance_os_patch_action" "tf-sample-bds-bds-instance-os-p
 
   patching_configs {
     batch_size                          = 0
+    node_ids                            = []
     patching_config_strategy            = ""
     tolerance_threshold_per_batch       = 0
     tolerance_threshold_per_domain      = 0

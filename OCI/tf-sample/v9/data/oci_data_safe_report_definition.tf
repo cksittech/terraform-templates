@@ -6,6 +6,9 @@ resource "oci_data_safe_report_definition" "tf-sample-data-safe-report-definitio
   freeform_tags  = {}
   parent_id      = ""
 
+  attestations {
+    text = ""
+  }
   column_filters {
     expressions = []
     field_name  = ""

@@ -14,6 +14,7 @@ resource "oci_core_instance" "tf-sample-core-instance" {
   instance_configuration_id               = ""
   ipxe_script                             = ""
   is_ai_enterprise_enabled                = false
+  is_local_nvme_data_loss_acknowledged    = false
   is_pv_encryption_in_transit_enabled     = false
   metadata                                = {}
   preserve_boot_volume                    = false

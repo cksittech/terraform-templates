@@ -49,6 +49,41 @@ resource "oci_psql_db_system" "tf-sample-psql-db-system" {
   management_policy {
     maintenance_window_start = ""
 
+    autoscaling_policy {
+      is_enabled = false
+
+      targets {
+        scaling_target = ""
+
+        capacity {
+          maximum_count = 0
+          minimum_count = 0
+        }
+        policies {
+          display_name    = ""
+          is_enabled      = false
+          policy_type     = ""
+          target_capacity = 0
+
+          execution_schedule {
+            expression = ""
+            timezone   = ""
+          }
+          metric {
+            name   = ""
+            source = ""
+          }
+          rules {
+            adjustment_count             = 0
+            cool_down_in_seconds         = 0
+            direction                    = ""
+            evaluation_window_in_seconds = 0
+            operator                     = ""
+            threshold                    = 0
+          }
+        }
+      }
+    }
     backup_policy {
       backup_start      = ""
       days_of_the_month = []
