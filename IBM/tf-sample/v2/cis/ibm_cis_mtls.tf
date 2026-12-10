@@ -4,4 +4,9 @@ resource "ibm_cis_mtls" "tf-sample-cis-mtls" {
   cis_id               = ""
   domain_id            = ""
   name                 = ""
+
+  zone {
+    domain_id = ""
+    hostnames = []
+  }
 }
