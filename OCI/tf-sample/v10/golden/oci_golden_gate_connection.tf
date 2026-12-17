@@ -1,0 +1,203 @@
+resource "oci_golden_gate_connection" "tf-sample-golden-gate-connection" {
+  access_key_id                               = ""
+  account_key_secret_id                       = ""
+  account_name                                = ""
+  auth_secret_secret_id                       = ""
+  auth_token_secret_id                        = ""
+  authentication_mode                         = ""
+  authentication_type                         = ""
+  azure_authority_host                        = ""
+  azure_tenant_id                             = ""
+  client_id                                   = ""
+  client_secret_secret_id                     = ""
+  cluster_endpoint                            = ""
+  cluster_id                                  = ""
+  cluster_placement_group_id                  = ""
+  compartment_id                              = ""
+  connection_factory                          = ""
+  connection_string                           = ""
+  connection_type                             = ""
+  connection_url                              = ""
+  consumer_properties                         = ""
+  core_site_xml                               = ""
+  database_id                                 = ""
+  database_name                               = ""
+  db_system_id                                = ""
+  defined_tags                                = {}
+  deployment_id                               = ""
+  description                                 = ""
+  display_name                                = ""
+  does_use_secret_ids                         = false
+  endpoint                                    = ""
+  fingerprint                                 = ""
+  freeform_tags                               = {}
+  host                                        = ""
+  is_lock_override                            = false
+  jndi_connection_factory                     = ""
+  jndi_initial_context_factory                = ""
+  jndi_provider_url                           = ""
+  jndi_security_credentials_secret_id         = ""
+  jndi_security_principal                     = ""
+  key_id                                      = ""
+  key_store_password_secret_id                = ""
+  key_store_secret_id                         = ""
+  key_store_type                              = ""
+  max_input_chars                             = 0
+  model_key                                   = ""
+  nsg_ids                                     = []
+  password_secret_id                          = ""
+  port                                        = 0
+  private_key_file_secret_id                  = ""
+  private_key_passphrase_secret_id            = ""
+  producer_properties                         = ""
+  provider_id                                 = ""
+  provider_type                               = ""
+  public_key_fingerprint                      = ""
+  redis_cluster_id                            = ""
+  region                                      = ""
+  rest_auth_secret_key_secret_id              = ""
+  rest_endpoint                               = ""
+  routing_method                              = ""
+  rpc_cipher                                  = ""
+  sas_token_secret_id                         = ""
+  secret_access_key_secret_id                 = ""
+  security_attributes                         = {}
+  security_protocol                           = ""
+  servers                                     = ""
+  service_account_key_file_secret_id          = ""
+  session_mode                                = ""
+  should_use_jndi                             = false
+  should_use_resource_principal               = false
+  should_validate_server_certificate          = false
+  ssl_ca                                      = ""
+  ssl_cert                                    = ""
+  ssl_client_keystash_secret_id               = ""
+  ssl_client_keystoredb_secret_id             = ""
+  ssl_crl                                     = ""
+  ssl_key_password_secret_id                  = ""
+  ssl_key_secret_id                           = ""
+  ssl_mode                                    = ""
+  ssl_server_certificate                      = ""
+  storage_credential_name                     = ""
+  stream_pool_id                              = ""
+  submit_mode                                 = ""
+  subnet_id                                   = ""
+  subscription_id                             = ""
+  technology_type                             = ""
+  tenancy_id                                  = ""
+  tenant_id                                   = ""
+  tls_ca_file                                 = ""
+  tls_certificate_key_file_password_secret_id = ""
+  tls_certificate_key_file_secret_id          = ""
+  tls_protocol                                = ""
+  trigger_refresh                             = false
+  trust_store_password_secret_id              = ""
+  trust_store_secret_id                       = ""
+  trust_store_type                            = ""
+  url                                         = ""
+  user_id                                     = ""
+  username                                    = ""
+  vault_id                                    = ""
+  wallet_secret_id                            = ""
+  warehouse_name                              = ""
+  workspace_url                               = ""
+
+  additional_attributes {
+    name  = ""
+    value = ""
+  }
+  artifact_location {
+    account_key               = ""
+    account_key_secret_id     = ""
+    endpoint_suffix           = ""
+    filesystem                = ""
+    location_type             = ""
+    path                      = ""
+    should_overwrite_existing = false
+    storage_account           = ""
+
+    configuration {
+      access_key_id                    = ""
+      authentication_type              = ""
+      bucket                           = ""
+      namespace                        = ""
+      par_url_secret_id                = ""
+      path                             = ""
+      private_key_file_secret_id       = ""
+      private_key_passphrase_secret_id = ""
+      public_key_fingerprint           = ""
+      region                           = ""
+      secret_access_key_secret_id      = ""
+      tenancy_id                       = ""
+      user_id                          = ""
+    }
+  }
+  auth_details {
+    api_key           = ""
+    api_key_secret_id = ""
+    auth_type         = ""
+    base_url          = ""
+    key_fingerprint   = ""
+    region            = ""
+    tenancy_id        = ""
+    user_id           = ""
+  }
+  bootstrap_servers {
+    host = ""
+    port = 0
+  }
+  catalog {
+    branch                  = ""
+    catalog_type            = ""
+    client_id               = ""
+    client_secret_secret_id = ""
+    glue_id                 = ""
+    name                    = ""
+    principal_role          = ""
+    properties_secret_id    = ""
+    uri                     = ""
+
+    catalog_config {
+      catalog_config_type = ""
+      database_id         = ""
+      database_type       = ""
+      deployment_id       = ""
+      password_secret_id  = ""
+      username            = ""
+    }
+  }
+  locks {
+    message = ""
+    type    = ""
+  }
+  storage {
+    access_key_id                      = ""
+    account_key_secret_id              = ""
+    account_name                       = ""
+    bucket                             = ""
+    container                          = ""
+    endpoint                           = ""
+    project_id                         = ""
+    properties                         = ""
+    properties_secret_id               = ""
+    region                             = ""
+    scheme_type                        = ""
+    secret_access_key_secret_id        = ""
+    service_account_key_file_secret_id = ""
+    storage_type                       = ""
+    trust_store_secret_id              = ""
+  }
+  warehouse_storage {
+    access_key_id               = ""
+    account_key                 = ""
+    account_key_secret_id       = ""
+    account_name                = ""
+    endpoint_url                = ""
+    namespace                   = ""
+    region                      = ""
+    secret_access_key           = ""
+    secret_access_key_secret_id = ""
+    storage_type                = ""
+    trust_store_secret_id       = ""
+  }
+}
