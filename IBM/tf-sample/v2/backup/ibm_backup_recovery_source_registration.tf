@@ -34,6 +34,7 @@ resource "ibm_backup_recovery_source_registration" "tf-sample-backup-recovery-so
     kubernetes_type                            = ""
     priority_class_name                        = ""
     san_fields                                 = []
+    upgrade_mode                               = ""
     velero_aws_plugin_image_location           = ""
     velero_image_location                      = ""
     velero_openshift_plugin_image_location     = ""

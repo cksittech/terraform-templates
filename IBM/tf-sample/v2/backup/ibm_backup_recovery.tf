@@ -168,6 +168,33 @@ resource "ibm_backup_recovery" "tf-sample-backup-recovery" {
               }
             }
           }
+          restore_hooks {
+            name                           = ""
+            post_hook_error_policy         = ""
+            pre_recovery_hook_timeout_secs = 0
+
+            label_selector {
+              key   = ""
+              value = ""
+            }
+            post_recovery_hooks {
+              command              = ""
+              command_timeout_secs = 0
+              container_name       = ""
+              wait_for_ready       = false
+              wait_timeout_secs    = 0
+            }
+            pre_recovery_hooks {
+              command         = ""
+              container_image = ""
+              container_name  = ""
+
+              volume_mounts {
+                mount_path = ""
+                name       = ""
+              }
+            }
+          }
           storage_class {
             use_storage_class_mapping = false
 
@@ -179,6 +206,25 @@ resource "ibm_backup_recovery" "tf-sample-backup-recovery" {
         }
         recover_cluster_scoped_resources {
           snapshot_id = ""
+
+          excluded_cluster_scoped_resources {
+            selected_resources {
+              api_group         = ""
+              is_cluster_scoped = false
+              kind              = ""
+              name              = ""
+              version           = ""
+            }
+          }
+          included_cluster_scoped_resources {
+            selected_resources {
+              api_group         = ""
+              is_cluster_scoped = false
+              kind              = ""
+              name              = ""
+              version           = ""
+            }
+          }
         }
         recover_protection_group_runs_params {
           archival_target_id           = 0

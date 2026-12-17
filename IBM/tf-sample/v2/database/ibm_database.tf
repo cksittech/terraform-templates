@@ -49,7 +49,8 @@ resource "ibm_database" "tf-sample-database" {
     }
   }
   backups {
-    preserve = false
+    preserve  = false
+    retention = ""
 
     automatic_backups {
       copy {

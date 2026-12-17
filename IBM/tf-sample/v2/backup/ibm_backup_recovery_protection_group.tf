@@ -33,16 +33,21 @@ resource "ibm_backup_recovery_protection_group" "tf-sample-backup-recovery-prote
     }
   }
   kubernetes_params {
-    enable_indexing                   = false
-    exclude_label_ids                 = []
-    exclude_object_ids                = []
-    label_ids                         = []
-    leverage_csi_snapshot             = false
-    non_snapshot_backup               = false
-    perform_source_side_deduplication = false
-    snapshot_timeout_seconds          = 0
-    volume_backup_failure             = false
+    cluster_scoped_resource_inclusion_policy = ""
+    enable_indexing                          = false
+    exclude_label_ids                        = []
+    exclude_object_ids                       = []
+    label_ids                                = []
+    leverage_csi_snapshot                    = false
+    non_snapshot_backup                      = false
+    perform_source_side_deduplication        = false
+    snapshot_timeout_seconds                 = 0
+    source_id                                = 0
+    volume_backup_failure                    = false
 
+    exclude_label_names {
+      names = []
+    }
     exclude_params {
       label_combination_method = ""
       label_filter_entity_type = ""
@@ -86,6 +91,9 @@ resource "ibm_backup_recovery_protection_group" "tf-sample-backup-recovery-prote
           name      = ""
         }
       }
+    }
+    label_names {
+      names = []
     }
     objects {
       backup_only_pvc             = false
