@@ -2,6 +2,8 @@ resource "alicloud_redis_tair_instance" "tf-sample-redis-tair-instance" {
   auto_renew                                     = ""
   auto_renew_period                              = ""
   backup_id                                      = ""
+  backup_period                                  = []
+  backup_time                                    = ""
   bandwidth_burst                                = false
   cluster_backup_id                              = ""
   config                                         = {}

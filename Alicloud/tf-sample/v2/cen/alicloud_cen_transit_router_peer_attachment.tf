@@ -6,6 +6,7 @@ resource "alicloud_cen_transit_router_peer_attachment" "tf-sample-cen-transit-ro
   cen_id                                = ""
   default_link_type                     = ""
   dry_run                               = false
+  force                                 = false
   peer_transit_router_id                = ""
   peer_transit_router_region_id         = ""
   resource_type                         = ""

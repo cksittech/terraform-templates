@@ -31,6 +31,7 @@ resource "alicloud_dts_synchronization_job" "tf-sample-dts-synchronization-job" 
   instance_class                     = ""
   job_parameters                     = ""
   reserve                            = ""
+  resource_group_id                  = ""
   source_endpoint_database_name      = ""
   source_endpoint_engine_name        = ""
   source_endpoint_instance_id        = ""
@@ -50,4 +51,6 @@ resource "alicloud_dts_synchronization_job" "tf-sample-dts-synchronization-job" 
   status                             = ""
   structure_initialization           = false
   synchronization_direction          = ""
+
+  tags = {}
 }

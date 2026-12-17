@@ -21,6 +21,9 @@ resource "alicloud_oss_bucket_replication" "tf-sample-oss-bucket-replication" {
     enabled = false
   }
   source_selection_criteria {
+    incremental_delete_marker {
+      status = ""
+    }
     sse_kms_encrypted_objects {
       status = ""
     }

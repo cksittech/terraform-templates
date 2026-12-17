@@ -1,4 +1,5 @@
 resource "alicloud_cms_metric_rule_template" "tf-sample-cms-metric-rule-template" {
+  append_mode               = ""
   apply_mode                = ""
   description               = ""
   enable_end_time           = ""

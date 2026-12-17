@@ -4,6 +4,7 @@ resource "alicloud_mongodb_instance" "tf-sample-mongodb-instance" {
   account_password_wo_version                 = 0
   auto_renew                                  = false
   auto_renew_duration                         = 0
+  backup_id                                   = ""
   backup_interval                             = ""
   backup_period                               = []
   backup_retention_period                     = 0

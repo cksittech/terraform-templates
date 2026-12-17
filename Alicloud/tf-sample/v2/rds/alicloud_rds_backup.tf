@@ -5,5 +5,6 @@ resource "alicloud_rds_backup" "tf-sample-rds-backup" {
   backup_type             = ""
   db_instance_id          = ""
   db_name                 = ""
+  expect_expire_time      = ""
   remove_from_state       = false
 }
